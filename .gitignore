@@ -1,6 +1,3 @@
-# Maintainer's private notes
-future-ideas.md
-
 # C++ build outputs
 build/
 build-*/
@@ -99,14 +96,6 @@ logs/
 # Local config overrides
 meridian.local.toml
 
-# Maintainer's private session files
-CLAUDE.md
-
-# Maintainer-private dirs and docs
-agents/
-docs/superpowers/
+# Local working files
 docs/audits/
-STATUS.md
 SPEC.md
-docs/plan.md
-GETTING-STARTED.md

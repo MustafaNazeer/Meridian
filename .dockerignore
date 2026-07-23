@@ -42,15 +42,8 @@ apps/replay/
 .vscode/
 .idea/
 .cache/
-.claude/
-.claude-plugins/
 
 # Python and tool caches.
 __pycache__/
 *.pyc
 .pytest_cache/
-
-# Local-only files (the global rules in ~/src/CLAUDE.md keep these
-# untracked, but the dockerignore should still drop them defensively).
-CLAUDE.md
-future-ideas.md
